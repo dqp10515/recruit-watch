@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "title": "关于ITER组织职员招聘的通知",
+    "url": "https://www.most.gov.cn/tztg/202612/t20261204_197861.html",
+    "source": "科技部通知公告（覆盖直属单位集中招聘）",
+    "group": "科技部",
+    "published": "2026-12-04",
+    "kind": "招聘公告",
+    "match": "普通公告",
+    "priority": false,
+    "first_seen": "2026-12-07 09:51 UTC"
+  },
+  {
+    "title": "中国科学院文献情报中心项目聘用工作人员招聘启事",
+    "url": "http://www.las.cas.cn/edu/rczp/202612/t20261204_8321547.html",
+    "source": "中国科学院文献情报中心招聘",
+    "group": "中科院",
+    "published": "2026-12-04",
+    "kind": "招聘公告",
+    "match": "普通公告",
+    "priority": false,
+    "first_seen": "2026-12-07 09:51 UTC"
+  },
+  {
+    "title": "中国科学院文献中心劳务派遣工作人员招聘启事",
+    "url": "http://www.las.cas.cn/edu/rczp/202612/t20261204_8321543.html",
+    "source": "中国科学院文献情报中心招聘",
+    "group": "中科院",
+    "published": "2026-12-04",
+    "kind": "招聘公告",
+    "match": "普通公告",
+    "priority": false,
+    "first_seen": "2026-12-07 09:51 UTC"
+  },
+  {
+    "title": "中国科学院文献情报中心数据资源部特别研究助理（博士后）招聘启事",
+    "url": "http://www.las.cas.cn/edu/rczp/202612/t20261202_8319481.html",
+    "source": "中国科学院文献情报中心招聘",
+    "group": "中科院",
+    "published": "2026-12-02",
+    "kind": "招聘公告",
+    "match": "专业匹配关键词",
+    "priority": true,
+    "first_seen": "2026-12-07 09:51 UTC"
+  }
+]
