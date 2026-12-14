@@ -1947,5 +1947,60 @@
     "match": "专业匹配关键词",
     "priority": true,
     "first_seen": "2026-12-07 09:51 UTC"
+  },
+  {
+    "title": "关于SKAO国际组织职员招聘 （2026年第11批）的通知",
+    "url": "https://www.most.gov.cn/tztg/202612/t20261211_197889.html",
+    "source": "科技部通知公告（覆盖直属单位集中招聘）",
+    "group": "科技部",
+    "published": "2026-12-01",
+    "kind": "招聘公告",
+    "match": "普通公告",
+    "priority": false,
+    "first_seen": "2026-12-14 15:40 UTC"
+  },
+  {
+    "title": "科技部直属事业单位（中国科学技术信息研究所）2026年度面向社会公开招聘工作人员笔试公告",
+    "url": "https://www.most.gov.cn/tztg/202611/t20261127_197895.html",
+    "source": "科技部通知公告（覆盖直属单位集中招聘）",
+    "group": "科技部",
+    "published": "2026-11-02",
+    "kind": "招聘进度",
+    "match": "普通公告",
+    "priority": false,
+    "first_seen": "2026-12-14 15:40 UTC"
+  },
+  {
+    "title": "中国计量科学研究院2026年度第二批公开招聘专业笔试公告",
+    "url": "https://www.nim.ac.cn/node/4023",
+    "source": "中国计量科学研究院招聘",
+    "group": "市场监管总局",
+    "published": "",
+    "kind": "招聘进度",
+    "match": "普通公告",
+    "priority": false,
+    "first_seen": "2026-12-14 15:40 UTC"
+  },
+  {
+    "title": "关于开展中国标准化研究院2026年下半年事业编制人员公开招聘专业笔试工作的通知",
+    "url": "https://www.cnis.ac.cn/rczp/syb/202612/t20261214_64565.html",
+    "source": "中国标准化研究院：事业编制招聘",
+    "group": "市场监管总局",
+    "published": "",
+    "kind": "招聘进度",
+    "match": "专业匹配关键词",
+    "priority": false,
+    "first_seen": "2026-12-14 15:40 UTC"
+  },
+  {
+    "title": "中国科学院文献情报中心岗位聘用人员招聘启事",
+    "url": "http://www.las.cas.cn/edu/rczp/202612/t20261210_8323541.html",
+    "source": "中国科学院文献情报中心招聘",
+    "group": "中科院",
+    "published": "2026-12-01",
+    "kind": "招聘公告",
+    "match": "普通公告",
+    "priority": false,
+    "first_seen": "2026-12-14 15:40 UTC"
   }
 ]
